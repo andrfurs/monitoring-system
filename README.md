@@ -3,7 +3,7 @@
 ## Складові системи
 
 - **Апаратна компонента**  
-  https://github.com/andrfurs/environmental-sensor
+  https://github.com/andrfurs/sensor
 
 - **Мобільний застосунок**  
   https://github.com/andrfurs/communicator
