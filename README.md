@@ -3,14 +3,17 @@
 ## Складові системи
 
 - **Апаратна компонента**  
-  https://github.com/...
+  https://github.com/andrfurs/environmental-sensor
 
 - **Мобільний застосунок**  
-  https://github.com/...
+  https://github.com/andrfurs/communicator
+
+- **Емулятор смартфона**  
+  https://github.com/andrfurs/emulator
 
 - **Серверна частина**  
-  https://github.com/...
+  https://github.com/andrfurs/server
 
 - **Аналітичний модуль та веб-панель**  
-  https://github.com/...
+  https://github.com/andrfurs/analytics
 
